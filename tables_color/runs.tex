@@ -1,0 +1,15 @@
+{\tabstyle
+\begin{tabular}{@{}lrllrllrll@{}}
+\toprule
+\rowcolor{tabhead}& \multicolumn{3}{c}{one note} & \multicolumn{3}{c}{two neighbouring notes} & \multicolumn{3}{c}{three neighbouring notes}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+\rowcolor{tabhead}& $n$ & $w$ & $b$ & $n$ & $w$ & $b$ & $n$ & $w$ & $b$\\
+\midrule
+\rowcolor{tabours}tune families & 1,069 & \best{.37} [.33, .41] & .18 [.13, .24] & 249 & \best{.41} [.33, .52] & .25 [.14, .35] & 73 & \best{.37} [.27, .51] & .30 [.18, .41]\\
+\rowcolor{tabzebra}\quad no inserted note nearby & 711 & \best{.45} [.40, .51] & .13 [.07, .19] & 154 & \best{.53} [.43, .69] & .20 [.07, .35] & 46 & \best{.36} [.24, .55] & .34 [.22, .48]\\
+\midrule
+simulated: whole tune & 1,100 & \best{.45} [.41, .50] & .13 [.09, .17] & 718 & \best{.48} [.43, .53] & .19 [.14, .24] & 159 & \best{.46} [.38, .54] & .21 [.13, .30]\\
+\rowcolor{tabzebra}simulated: notes before & 1,100 & .06 [.02, .09] & \best{.63} [.58, .70] & 721 & .02 [$-$.02, .06] & \best{.70} [.66, .77] & 157 & $-$.03 [$-$.11, .05] & \best{.76} [.68, .84]\\
+simulated: neither & 1,100 & \best{.08} [.04, .13] & .03 [$-$.01, .07] & 699 & \best{.08} [.03, .14] & .03 [$-$.01, .08] & 158 & \best{.09} [.00, .18] & .08 [$-$.01, .15]\\
+\bottomrule
+\end{tabular}}%

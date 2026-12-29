@@ -1,0 +1,8 @@
+numpy>=1.26,<2.1
+pandas>=2.2
+scipy>=1.13
+matplotlib>=3.10
+numba>=0.60
+# only for the full experiments
+torch>=2.5
+openpyxl>=3.1

@@ -1,0 +1,4 @@
+"""s and r of a sample of held-out tunes, as at the end of exp.py train. usage: sur.py FOLD"""
+import sys, os, pickle, numpy as np, torch; from exp import W, PK, A; from model import Net, surprise; f = int(sys.argv[1]); D = 'cuda'; te = [o for o in pickle.load(open(PK, 'rb')) if o['fold'] == f]; net = Net(A, (8, 5, 4, 7), T=250, d=192, L=4, h=6, p=.15).to(D); net.load_state_dict(torch.load(os.path.join(W, f'net_{f}.pt'), weights_only=True)); net.eval(); out = {}
+for i in np.random.default_rng(0).permutation(len(te))[:200]: o = te[i]; s, r = surprise(net, torch.tensor(o['x'], device=D), torch.tensor(o['c'], device=D)); out[o['id']] = (s.cpu().numpy(), r.cpu().numpy())
+pickle.dump(out, open(os.path.join(W, f'sur_{f}.pkl'), 'wb')); print('fold', f, len(out), 'tunes, mean s, r', *(round(float(np.concatenate([v[i] for v in out.values()]).mean()), 4) for i in (0, 1)))

@@ -1,0 +1,15 @@
+600 2.0828
+1200 1.9261
+1800 1.4979
+2400 1.2988
+3000 1.212
+3600 1.1513
+4200 1.1112
+4800 1.0714
+5400 1.0582
+6000 1.0563
+fold 1 m train 12570 val nll 1.0563
+results m 1 169 tunes
+results/semi_whole m 1 341 tunes
+results/semi_past m 1 340 tunes
+results/semi_half m 1 339 tunes

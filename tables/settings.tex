@@ -1,0 +1,16 @@
+\begin{center}\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.27\columnwidth}>{\raggedright\arraybackslash}p{.67\columnwidth}@{}}
+\toprule
+item & value\\\midrule
+collection & MTC-FS-INST 2.0, 18,109 scores (CC BY-NC-SA 3.0); 17,879 used; left out: 142 with fewer than 12 or more than 250 notes, 88 outside the range\\
+note & pitch relative to the tonic, 40 values; given: duration (8 classes), metrical position (5), first and last note of a phrase (4), metre (7)\\
+network & causal transformer, 4 layers, width 192, 6 heads, dropout .15, 1.85 million parameters\\
+training & AdamW, 6,000 steps, 64 tunes per batch, learning rate $10^{-3}$ with cosine decay; checkpoint with the lowest validation loss\\
+folds & ten; families that share more than 20\% of their patterns of 12 intervals are in the same fold; tunes that share more than 15\% of their patterns of 8 intervals with an analysed tune are removed from training (321--521 per fold)\\
+families & at least 4 tunes, at most 12 drawn at random; one stanza per song\\
+alignment & global (Needleman--Wunsch), gap $-.6$; best of seven transpositions; tunes that share less than half of the notes with the most central tune are left out\\
+agreed note & at least 3 other tunes, all with the same pitch\\
+isolated change & two notes before and two after are aligned and unchanged\\
+intervals & 95\%, bootstrap over tune families\\
+\bottomrule
+\end{tabular}\end{center}

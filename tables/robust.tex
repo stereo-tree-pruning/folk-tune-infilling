@@ -1,0 +1,24 @@
+\begin{tabular}{lrrllrll}
+\toprule
+& loss & & & & & \multicolumn{2}{c}{fit of best $k$ minus fit of}\\\cmidrule(lr){7-8}
+variant & (nats) & notes & $w$ & $b$ & best $k$ & notes before & whole tune\\
+\midrule
+main result & 1.213 & 1069 & .37 [.33, .42] & .18 [.13, .23] & 3 & .17 [.13, .22] & .04 [.01, .06]\\
+\midrule
+2 layers, width 64 & 1.631 & 1069 & .45 [.38, .52] & .09 [.02, .18] & 4 & .14 [.11, .18] & .03 [.01, .05]\\
+4 layers, width 192, other seed & 1.218 & 1069 & .37 [.34, .42] & .18 [.13, .23] & 3 & .17 [.12, .21] & .03 [.00, .05]\\
+6 layers, width 256 & 1.249 & 1069 & .34 [.30, .39] & .21 [.16, .27] & 2 & .16 [.11, .20] & .05 [.02, .08]\\
+\midrule
+consensus of at least 2 other tunes &  & 1779 & .39 [.36, .43] & .15 [.10, .19] & 6 & .19 [.15, .22] & .03 [.01, .04]\\
+consensus of at least 5 other tunes &  & 500 & .38 [.32, .45] & .15 [.07, .23] & 3 & .19 [.12, .25] & .05 [.01, .09]\\
+1 unchanged note on each side &  & 1800 & .35 [.32, .39] & .18 [.13, .22] & 6 & .15 [.11, .18] & .03 [.01, .04]\\
+3 unchanged notes on each side &  & 794 & .35 [.31, .40] & .22 [.17, .28] & 3 & .14 [.09, .20] & .04 [.01, .07]\\
+\midrule
+tunes left out by the main sample &  & 104 & .38 [.23, .60] & .26 [.10, .48] & 2 & .14 [$-$.02, .29] & .05 [$-$.01, .12]\\
+\midrule
+no inserted note nearby &  & 711 & .45 [.40, .51] & .13 [.06, .19] & 3 & .30 [.24, .36] & .07 [.04, .11]\\
+an inserted note nearby &  & 358 & .22 [.16, .30] & .29 [.21, .38] & 0 & .00 [.00, .00] & .01 [$-$.06, .08]\\
+\midrule
+Markov model of order 5, no rhythm & 1.767 & 1069 & .26 [.23, .30] & .13 [.09, .18] & 2 & .14 [.10, .19] & .01 [$-$.01, .04]\\
+\bottomrule
+\end{tabular}

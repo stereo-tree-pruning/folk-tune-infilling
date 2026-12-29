@@ -1,0 +1,10 @@
+fold 0 ng val nll 1.777 train 12621
+fold 1 ng val nll 1.7577 train 12570
+fold 2 ng val nll 1.7517 train 12756
+fold 3 ng val nll 1.753 train 12507
+fold 4 ng val nll 1.7624 train 12423
+fold 5 ng val nll 1.7798 train 12661
+fold 6 ng val nll 1.7766 train 12748
+fold 7 ng val nll 1.7734 train 12328
+fold 8 ng val nll 1.7714 train 12558
+fold 9 ng val nll 1.7698 train 12735
